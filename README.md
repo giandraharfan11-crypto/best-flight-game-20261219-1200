@@ -1,6 +1,7 @@
 # Lentera Langit — Archipelago Flight
 
 ![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/giandraharfan11-crypto/best-flight-game-20261219-1200/rank.svg)
 
 Entri resmi untuk kompetisi make.fun best-flight-game-20261219-1200; badge di atas menandai status kompetisi entri ini.
 
