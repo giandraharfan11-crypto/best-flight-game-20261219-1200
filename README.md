@@ -1,5 +1,9 @@
 # Lentera Langit — Archipelago Flight
 
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+
+Entri resmi untuk kompetisi make.fun best-flight-game-20261219-1200; badge di atas menandai status kompetisi entri ini.
+
 A golden-hour flight game over a tropical archipelago. Thread the glowing
 rings in order, manage fuel and crosswind, then bring your little seaplane
 home to the island runway before the light fades.
